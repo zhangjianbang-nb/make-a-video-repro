@@ -1,0 +1,64 @@
+{
+  "models": {
+    "baseline_per_frame": {
+      "speed": {
+        "mean": 0.30555,
+        "std": 0.02516
+      },
+      "jerk": {
+        "mean": 0.31552,
+        "std": 0.05834
+      },
+      "flicker": {
+        "mean": 17.87869,
+        "std": 7.04839
+      },
+      "area_cv": {
+        "mean": 0.37138,
+        "std": 0.24654
+      },
+      "text_acc_frame": {
+        "mean": 0.85417,
+        "std": 0.27402
+      },
+      "missing_frames": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "text_acc_video": 0.8333
+    },
+    "make_a_video_temporal": {
+      "speed": {
+        "mean": 0.29666,
+        "std": 0.02448
+      },
+      "jerk": {
+        "mean": 0.29638,
+        "std": 0.05816
+      },
+      "flicker": {
+        "mean": 17.78739,
+        "std": 6.52441
+      },
+      "area_cv": {
+        "mean": 0.37485,
+        "std": 0.24468
+      },
+      "text_acc_frame": {
+        "mean": 0.89583,
+        "std": 0.18281
+      },
+      "missing_frames": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "text_acc_video": 1.0
+    }
+  },
+  "num_captions": 6,
+  "seeds": [
+    1000
+  ],
+  "guidance": 3.0,
+  "noise_mode": "independent"
+}

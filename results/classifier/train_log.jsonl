@@ -1,0 +1,15 @@
+{"event": "epoch", "epoch": 1, "color_acc": 0.1602, "shape_acc": 0.2969, "elapsed_s": 0.5}
+{"event": "eval", "color_acc": 0.3984, "shape_acc": 0.3438, "elapsed_s": 0.5}
+{"event": "epoch", "epoch": 1, "color_acc": 0.9467, "shape_acc": 0.7047, "elapsed_s": 2.1}
+{"event": "epoch", "epoch": 2, "color_acc": 1.0, "shape_acc": 0.9579, "elapsed_s": 3.7}
+{"event": "epoch", "epoch": 3, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 5.2}
+{"event": "epoch", "epoch": 4, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 6.7}
+{"event": "epoch", "epoch": 5, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 8.0}
+{"event": "epoch", "epoch": 6, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 9.3}
+{"event": "epoch", "epoch": 7, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 10.7}
+{"event": "epoch", "epoch": 8, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 12.1}
+{"event": "epoch", "epoch": 9, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 13.4}
+{"event": "epoch", "epoch": 10, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 14.7}
+{"event": "epoch", "epoch": 11, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 15.9}
+{"event": "epoch", "epoch": 12, "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 17.4}
+{"event": "eval", "color_acc": 1.0, "shape_acc": 1.0, "elapsed_s": 17.5}

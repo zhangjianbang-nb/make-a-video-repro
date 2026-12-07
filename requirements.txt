@@ -1,0 +1,7 @@
+# This reproduction is run with an existing PyTorch environment; nothing is
+# installed by the project itself.  Tested with:
+#   Python 3.12, torch 2.15.0 (MPS), torchvision 0.29.2, numpy 2.5.4, Pillow 13.0.0
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+Pillow>=10.0

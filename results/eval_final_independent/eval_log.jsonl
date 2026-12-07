@@ -1,0 +1,14 @@
+{"event": "sample", "model": "baseline_per_frame", "caption": "a red circle", "seed": 1000, "text_acc": 0.875, "jerk": 0.24323, "speed": 0.2778, "elapsed_s": 1.4}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a red square", "seed": 1000, "text_acc": 1.0, "jerk": 0.31816, "speed": 0.317, "elapsed_s": 2.5}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a red triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.37751, "speed": 0.3435, "elapsed_s": 3.6}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a green circle", "seed": 1000, "text_acc": 0.25, "jerk": 0.28327, "speed": 0.2824, "elapsed_s": 4.7}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a green square", "seed": 1000, "text_acc": 1.0, "jerk": 0.26653, "speed": 0.2848, "elapsed_s": 5.7}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a green triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.40442, "speed": 0.3278, "elapsed_s": 6.8}
+{"event": "aggregate", "model": "baseline_per_frame", "speed": {"mean": 0.30555, "std": 0.02516}, "jerk": {"mean": 0.31552, "std": 0.05834}, "flicker": {"mean": 17.87869, "std": 7.04839}, "area_cv": {"mean": 0.37138, "std": 0.24654}, "text_acc_frame": {"mean": 0.85417, "std": 0.27402}, "missing_frames": {"mean": 0.0, "std": 0.0}, "elapsed_s": 6.8}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a red circle", "seed": 1000, "text_acc": 0.875, "jerk": 0.23293, "speed": 0.27, "elapsed_s": 10.4}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a red square", "seed": 1000, "text_acc": 1.0, "jerk": 0.29745, "speed": 0.3046, "elapsed_s": 14.0}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a red triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.32759, "speed": 0.3262, "elapsed_s": 17.6}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a green circle", "seed": 1000, "text_acc": 0.5, "jerk": 0.26386, "speed": 0.2751, "elapsed_s": 21.2}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a green square", "seed": 1000, "text_acc": 1.0, "jerk": 0.25011, "speed": 0.2753, "elapsed_s": 24.8}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a green triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.40637, "speed": 0.3288, "elapsed_s": 28.4}
+{"event": "aggregate", "model": "make_a_video_temporal", "speed": {"mean": 0.29666, "std": 0.02448}, "jerk": {"mean": 0.29638, "std": 0.05816}, "flicker": {"mean": 17.78739, "std": 6.52441}, "area_cv": {"mean": 0.37485, "std": 0.24468}, "text_acc_frame": {"mean": 0.89583, "std": 0.18281}, "missing_frames": {"mean": 0.0, "std": 0.0}, "elapsed_s": 28.4}

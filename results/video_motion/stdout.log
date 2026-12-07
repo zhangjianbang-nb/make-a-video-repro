@@ -1,0 +1,66 @@
+/Users/whu/workspace/ai_workspace/make-a-video-repro-20261207/mav/model.py:50: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=layers)
+loaded base checkpoint step=6000 (missing temporal keys=91, unexpected=0)
+initialised temporal weights from results/video/ckpt_final.pt step=6000
+{"event": "start", "device": "mps", "params_total": 5882947, "params_trainable": 536576, "params_frozen": 5346371, "temporal_conv": true, "temporal_attn": true, "shared_noise": false, "motion_loss": 0.5, "init_video": "results/video/ckpt_final.pt", "video_training_uses_text": false, "steps": 1500, "batch_size": 4, "num_videos": 8000, "elapsed_s": 5.1}
+{"event": "train", "step": 25, "loss": 640.8446, "lr": 5e-05, "motion": 1281.68151, "elapsed_s": 14.1}
+{"event": "train", "step": 50, "loss": 0.541, "lr": 0.0001, "motion": 1.07594, "elapsed_s": 22.5}
+{"event": "train", "step": 75, "loss": 0.1056, "lr": 0.0001, "motion": 0.20489, "elapsed_s": 31.0}
+{"event": "train", "step": 100, "loss": 0.0101, "lr": 0.0001, "motion": 0.0138, "elapsed_s": 39.4}
+{"event": "train", "step": 125, "loss": 1235.382, "lr": 0.0001, "motion": 2470.75838, "elapsed_s": 47.8}
+{"event": "train", "step": 150, "loss": 0.0229, "lr": 0.0001, "motion": 0.0398, "elapsed_s": 56.2}
+{"event": "train", "step": 175, "loss": 0.0372, "lr": 0.0001, "motion": 0.06732, "elapsed_s": 64.5}
+{"event": "train", "step": 200, "loss": 0.0583, "lr": 0.0001, "motion": 0.11063, "elapsed_s": 73.0}
+{"event": "train", "step": 225, "loss": 0.0078, "lr": 0.0001, "motion": 0.00899, "elapsed_s": 81.6}
+{"event": "train", "step": 250, "loss": 0.0208, "lr": 0.0001, "motion": 0.03553, "elapsed_s": 90.1}
+{"event": "train", "step": 275, "loss": 0.583, "lr": 0.0001, "motion": 1.15937, "elapsed_s": 98.4}
+{"event": "train", "step": 300, "loss": 1.293, "lr": 0.0001, "motion": 2.57932, "elapsed_s": 106.8}
+{"event": "train", "step": 325, "loss": 0.0195, "lr": 0.0001, "motion": 0.03142, "elapsed_s": 115.3}
+{"event": "train", "step": 350, "loss": 0.0207, "lr": 0.0001, "motion": 0.03549, "elapsed_s": 123.7}
+{"event": "train", "step": 375, "loss": 0.0213, "lr": 0.0001, "motion": 0.03762, "elapsed_s": 132.2}
+{"event": "train", "step": 400, "loss": 0.0054, "lr": 0.0001, "motion": 0.00541, "elapsed_s": 140.8}
+{"event": "train", "step": 425, "loss": 0.0404, "lr": 0.0001, "motion": 0.07431, "elapsed_s": 149.4}
+{"event": "train", "step": 450, "loss": 0.0637, "lr": 0.0001, "motion": 0.12008, "elapsed_s": 158.0}
+{"event": "train", "step": 475, "loss": 0.0091, "lr": 0.0001, "motion": 0.00998, "elapsed_s": 166.6}
+{"event": "train", "step": 500, "loss": 0.0217, "lr": 0.0001, "motion": 0.03843, "elapsed_s": 175.1}
+{"event": "train", "step": 525, "loss": 0.016, "lr": 0.0001, "motion": 0.02483, "elapsed_s": 190.9}
+{"event": "train", "step": 550, "loss": 0.6431, "lr": 0.0001, "motion": 1.28083, "elapsed_s": 199.4}
+{"event": "train", "step": 575, "loss": 0.0202, "lr": 0.0001, "motion": 0.03504, "elapsed_s": 207.9}
+{"event": "train", "step": 600, "loss": 0.0105, "lr": 0.0001, "motion": 0.01569, "elapsed_s": 216.4}
+{"event": "train", "step": 625, "loss": 0.039, "lr": 0.0001, "motion": 0.06944, "elapsed_s": 225.0}
+{"event": "train", "step": 650, "loss": 0.0228, "lr": 0.0001, "motion": 0.03963, "elapsed_s": 233.5}
+{"event": "train", "step": 675, "loss": 0.0298, "lr": 0.0001, "motion": 0.05322, "elapsed_s": 242.0}
+{"event": "train", "step": 700, "loss": 0.0074, "lr": 0.0001, "motion": 0.00853, "elapsed_s": 250.6}
+{"event": "train", "step": 725, "loss": 0.0125, "lr": 0.0001, "motion": 0.01876, "elapsed_s": 259.2}
+{"event": "train", "step": 750, "loss": 0.0437, "lr": 0.0001, "motion": 0.08219, "elapsed_s": 267.8}
+{"event": "train", "step": 775, "loss": 0.0072, "lr": 0.0001, "motion": 0.00838, "elapsed_s": 278.9}
+{"event": "train", "step": 800, "loss": 0.0178, "lr": 0.0001, "motion": 0.02894, "elapsed_s": 293.0}
+{"event": "train", "step": 825, "loss": 0.0213, "lr": 0.0001, "motion": 0.0371, "elapsed_s": 305.6}
+{"event": "train", "step": 850, "loss": 0.1803, "lr": 0.0001, "motion": 0.35477, "elapsed_s": 319.4}
+{"event": "train", "step": 875, "loss": 0.0107, "lr": 0.0001, "motion": 0.01515, "elapsed_s": 332.0}
+{"event": "train", "step": 900, "loss": 0.6236, "lr": 0.0001, "motion": 1.24101, "elapsed_s": 342.7}
+{"event": "train", "step": 925, "loss": 1246.2031, "lr": 0.0001, "motion": 2492.40027, "elapsed_s": 351.3}
+{"event": "train", "step": 950, "loss": 0.0505, "lr": 0.0001, "motion": 0.0948, "elapsed_s": 359.9}
+{"event": "train", "step": 975, "loss": 0.065, "lr": 0.0001, "motion": 0.1249, "elapsed_s": 368.5}
+{"event": "train", "step": 1000, "loss": 0.0159, "lr": 0.0001, "motion": 0.02461, "elapsed_s": 377.1}
+{"event": "train", "step": 1025, "loss": 1632.659, "lr": 0.0001, "motion": 3265.31131, "elapsed_s": 393.0}
+{"event": "train", "step": 1050, "loss": 1258.98, "lr": 0.0001, "motion": 2517.95028, "elapsed_s": 401.5}
+{"event": "train", "step": 1075, "loss": 0.0089, "lr": 0.0001, "motion": 0.0115, "elapsed_s": 409.9}
+{"event": "train", "step": 1100, "loss": 0.0311, "lr": 0.0001, "motion": 0.05594, "elapsed_s": 418.5}
+{"event": "train", "step": 1125, "loss": 0.0242, "lr": 0.0001, "motion": 0.04193, "elapsed_s": 427.3}
+{"event": "train", "step": 1150, "loss": 0.0326, "lr": 0.0001, "motion": 0.05998, "elapsed_s": 435.8}
+{"event": "train", "step": 1175, "loss": 0.0456, "lr": 0.0001, "motion": 0.08614, "elapsed_s": 444.5}
+{"event": "train", "step": 1200, "loss": 0.0977, "lr": 0.0001, "motion": 0.19038, "elapsed_s": 453.2}
+{"event": "train", "step": 1225, "loss": 0.0191, "lr": 0.0001, "motion": 0.0321, "elapsed_s": 461.7}
+{"event": "train", "step": 1250, "loss": 0.01, "lr": 0.0001, "motion": 0.01506, "elapsed_s": 470.3}
+{"event": "train", "step": 1275, "loss": 0.0069, "lr": 0.0001, "motion": 0.0084, "elapsed_s": 478.8}
+{"event": "train", "step": 1300, "loss": 1121.1502, "lr": 0.0001, "motion": 2242.29469, "elapsed_s": 487.3}
+{"event": "train", "step": 1325, "loss": 0.0587, "lr": 0.0001, "motion": 0.11186, "elapsed_s": 495.7}
+{"event": "train", "step": 1350, "loss": 0.0114, "lr": 0.0001, "motion": 0.01709, "elapsed_s": 504.2}
+{"event": "train", "step": 1375, "loss": 0.1377, "lr": 0.0001, "motion": 0.26995, "elapsed_s": 512.6}
+{"event": "train", "step": 1400, "loss": 0.1991, "lr": 0.0001, "motion": 0.39275, "elapsed_s": 521.1}
+{"event": "train", "step": 1425, "loss": 0.0508, "lr": 0.0001, "motion": 0.09592, "elapsed_s": 529.8}
+{"event": "train", "step": 1450, "loss": 0.6194, "lr": 0.0001, "motion": 1.23072, "elapsed_s": 538.3}
+{"event": "train", "step": 1475, "loss": 0.3833, "lr": 0.0001, "motion": 0.75805, "elapsed_s": 547.3}
+{"event": "train", "step": 1500, "loss": 0.9594, "lr": 0.0001, "motion": 1.90991, "elapsed_s": 561.2}
+{"event": "done", "step": 1500, "elapsed_s": 582.8}

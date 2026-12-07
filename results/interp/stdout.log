@@ -1,0 +1,33 @@
+{"event": "start", "device": "mps", "params": 1027827, "steps": 1500, "batch_size": 32, "num_videos": 4000, "elapsed_s": 4.6}
+{"event": "train", "step": 50, "l1": 0.13949, "elapsed_s": 7.5}
+{"event": "train", "step": 100, "l1": 0.18588, "elapsed_s": 9.4}
+{"event": "train", "step": 150, "l1": 0.21909, "elapsed_s": 11.3}
+{"event": "train", "step": 200, "l1": 0.2589, "elapsed_s": 13.2}
+{"event": "train", "step": 250, "l1": 0.29347, "elapsed_s": 15.1}
+{"event": "train", "step": 300, "l1": 0.32193, "elapsed_s": 17.0}
+{"event": "train", "step": 350, "l1": 0.34872, "elapsed_s": 18.9}
+{"event": "train", "step": 400, "l1": 0.37538, "elapsed_s": 20.7}
+{"event": "train", "step": 450, "l1": 0.39805, "elapsed_s": 22.6}
+{"event": "train", "step": 500, "l1": 0.42191, "elapsed_s": 24.5}
+{"event": "train", "step": 550, "l1": 0.44516, "elapsed_s": 26.5}
+{"event": "train", "step": 600, "l1": 0.46699, "elapsed_s": 28.4}
+{"event": "train", "step": 650, "l1": 0.48743, "elapsed_s": 30.4}
+{"event": "train", "step": 700, "l1": 0.50624, "elapsed_s": 32.3}
+{"event": "train", "step": 750, "l1": 0.52414, "elapsed_s": 34.3}
+{"event": "train", "step": 800, "l1": 0.54157, "elapsed_s": 36.2}
+{"event": "train", "step": 850, "l1": 0.55995, "elapsed_s": 38.1}
+{"event": "train", "step": 900, "l1": 0.57652, "elapsed_s": 40.0}
+{"event": "train", "step": 950, "l1": 0.59289, "elapsed_s": 41.8}
+{"event": "train", "step": 1000, "l1": 0.6097, "elapsed_s": 43.7}
+{"event": "train", "step": 1050, "l1": 0.6258, "elapsed_s": 45.6}
+{"event": "train", "step": 1100, "l1": 0.64112, "elapsed_s": 47.5}
+{"event": "train", "step": 1150, "l1": 0.65673, "elapsed_s": 49.4}
+{"event": "train", "step": 1200, "l1": 0.67177, "elapsed_s": 51.4}
+{"event": "train", "step": 1250, "l1": 0.68588, "elapsed_s": 53.4}
+{"event": "train", "step": 1300, "l1": 0.70022, "elapsed_s": 55.4}
+{"event": "train", "step": 1350, "l1": 0.71482, "elapsed_s": 57.4}
+{"event": "train", "step": 1400, "l1": 0.72902, "elapsed_s": 59.5}
+{"event": "train", "step": 1450, "l1": 0.74289, "elapsed_s": 61.5}
+{"event": "train", "step": 1500, "l1": 0.75647, "elapsed_s": 63.5}
+{"event": "eval", "psnr": 35.658, "eval_videos": 200, "elapsed_s": 67.0}
+{"event": "done", "step": 1500, "elapsed_s": 67.0}

@@ -1,0 +1,45 @@
+/Users/whu/workspace/ai_workspace/make-a-video-repro-20261207/mav/model.py:50: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=layers)
+loaded base checkpoint step=6000 (missing temporal keys=63, unexpected=0)
+{"event": "start", "device": "mps", "params_total": 5876803, "params_trainable": 530432, "params_frozen": 5346371, "temporal_conv": false, "temporal_attn": true, "shared_noise": false, "motion_loss": 0.0, "init_video": null, "video_training_uses_text": false, "steps": 1000, "batch_size": 4, "num_videos": 8000, "elapsed_s": 5.6}
+{"event": "train", "step": 25, "loss": 0.0052, "lr": 0.0001, "elapsed_s": 9.5}
+{"event": "train", "step": 50, "loss": 0.0038, "lr": 0.0002, "elapsed_s": 13.1}
+{"event": "train", "step": 75, "loss": 0.004, "lr": 0.0002, "elapsed_s": 16.6}
+{"event": "train", "step": 100, "loss": 0.0043, "lr": 0.0002, "elapsed_s": 20.1}
+{"event": "train", "step": 125, "loss": 0.0036, "lr": 0.0002, "elapsed_s": 23.7}
+{"event": "train", "step": 150, "loss": 0.0035, "lr": 0.0002, "elapsed_s": 27.3}
+{"event": "train", "step": 175, "loss": 0.0039, "lr": 0.0002, "elapsed_s": 31.0}
+{"event": "train", "step": 200, "loss": 0.0036, "lr": 0.0002, "elapsed_s": 34.7}
+{"event": "train", "step": 225, "loss": 0.0042, "lr": 0.0002, "elapsed_s": 38.4}
+{"event": "train", "step": 250, "loss": 0.0038, "lr": 0.0002, "elapsed_s": 42.1}
+{"event": "train", "step": 275, "loss": 0.0041, "lr": 0.0002, "elapsed_s": 45.8}
+{"event": "train", "step": 300, "loss": 0.0043, "lr": 0.0002, "elapsed_s": 49.5}
+{"event": "train", "step": 325, "loss": 0.0044, "lr": 0.0002, "elapsed_s": 53.2}
+{"event": "train", "step": 350, "loss": 0.0036, "lr": 0.0002, "elapsed_s": 56.9}
+{"event": "train", "step": 375, "loss": 0.0031, "lr": 0.0002, "elapsed_s": 60.6}
+{"event": "train", "step": 400, "loss": 0.0032, "lr": 0.0002, "elapsed_s": 64.3}
+{"event": "train", "step": 425, "loss": 0.0039, "lr": 0.0002, "elapsed_s": 68.1}
+{"event": "train", "step": 450, "loss": 0.0041, "lr": 0.0002, "elapsed_s": 71.8}
+{"event": "train", "step": 475, "loss": 0.0053, "lr": 0.0002, "elapsed_s": 75.4}
+{"event": "train", "step": 500, "loss": 0.0031, "lr": 0.0002, "elapsed_s": 79.1}
+{"event": "train", "step": 525, "loss": 0.0049, "lr": 0.0002, "elapsed_s": 84.7}
+{"event": "train", "step": 550, "loss": 0.0031, "lr": 0.0002, "elapsed_s": 88.4}
+{"event": "train", "step": 575, "loss": 0.0031, "lr": 0.0002, "elapsed_s": 92.1}
+{"event": "train", "step": 600, "loss": 0.0032, "lr": 0.0002, "elapsed_s": 95.8}
+{"event": "train", "step": 625, "loss": 0.0052, "lr": 0.0002, "elapsed_s": 99.4}
+{"event": "train", "step": 650, "loss": 0.0034, "lr": 0.0002, "elapsed_s": 103.0}
+{"event": "train", "step": 675, "loss": 0.0037, "lr": 0.0002, "elapsed_s": 106.6}
+{"event": "train", "step": 700, "loss": 0.0036, "lr": 0.0002, "elapsed_s": 110.2}
+{"event": "train", "step": 725, "loss": 0.0036, "lr": 0.0002, "elapsed_s": 113.8}
+{"event": "train", "step": 750, "loss": 0.0033, "lr": 0.0002, "elapsed_s": 117.6}
+{"event": "train", "step": 775, "loss": 0.0032, "lr": 0.0002, "elapsed_s": 121.3}
+{"event": "train", "step": 800, "loss": 0.0037, "lr": 0.0002, "elapsed_s": 125.1}
+{"event": "train", "step": 825, "loss": 0.003, "lr": 0.0002, "elapsed_s": 128.8}
+{"event": "train", "step": 850, "loss": 0.0033, "lr": 0.0002, "elapsed_s": 132.5}
+{"event": "train", "step": 875, "loss": 0.0035, "lr": 0.0002, "elapsed_s": 136.2}
+{"event": "train", "step": 900, "loss": 0.0035, "lr": 0.0002, "elapsed_s": 139.8}
+{"event": "train", "step": 925, "loss": 0.0032, "lr": 0.0002, "elapsed_s": 143.4}
+{"event": "train", "step": 950, "loss": 0.0032, "lr": 0.0002, "elapsed_s": 147.1}
+{"event": "train", "step": 975, "loss": 0.0028, "lr": 0.0002, "elapsed_s": 150.8}
+{"event": "train", "step": 1000, "loss": 0.004, "lr": 0.0002, "elapsed_s": 154.5}
+{"event": "done", "step": 1000, "elapsed_s": 158.1}

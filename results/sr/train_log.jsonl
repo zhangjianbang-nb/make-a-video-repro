@@ -1,0 +1,30 @@
+{"event": "start", "device": "mps", "params": 299971, "steps": 20, "batch_size": 8, "num_images": 64, "elapsed_s": 0.0}
+{"event": "eval", "psnr": 33.183, "eval_images": 8, "elapsed_s": 0.8}
+{"event": "done", "step": 20, "elapsed_s": 0.8}
+{"event": "start", "device": "mps", "params": 299971, "steps": 1200, "batch_size": 32, "num_images": 20000, "elapsed_s": 6.9}
+{"event": "train", "step": 50, "l1": 0.01223, "elapsed_s": 11.9}
+{"event": "train", "step": 100, "l1": 0.02084, "elapsed_s": 16.5}
+{"event": "train", "step": 150, "l1": 0.02919, "elapsed_s": 21.0}
+{"event": "train", "step": 200, "l1": 0.03655, "elapsed_s": 25.5}
+{"event": "train", "step": 250, "l1": 0.04238, "elapsed_s": 30.0}
+{"event": "train", "step": 300, "l1": 0.04698, "elapsed_s": 34.7}
+{"event": "train", "step": 350, "l1": 0.05055, "elapsed_s": 39.4}
+{"event": "train", "step": 400, "l1": 0.05343, "elapsed_s": 44.0}
+{"event": "train", "step": 450, "l1": 0.05591, "elapsed_s": 48.6}
+{"event": "train", "step": 500, "l1": 0.0581, "elapsed_s": 53.2}
+{"event": "train", "step": 550, "l1": 0.06008, "elapsed_s": 57.8}
+{"event": "train", "step": 600, "l1": 0.0619, "elapsed_s": 62.3}
+{"event": "train", "step": 650, "l1": 0.06359, "elapsed_s": 67.3}
+{"event": "train", "step": 700, "l1": 0.0652, "elapsed_s": 72.2}
+{"event": "train", "step": 750, "l1": 0.06669, "elapsed_s": 76.8}
+{"event": "train", "step": 800, "l1": 0.0681, "elapsed_s": 81.3}
+{"event": "train", "step": 850, "l1": 0.06944, "elapsed_s": 85.9}
+{"event": "train", "step": 900, "l1": 0.07075, "elapsed_s": 90.5}
+{"event": "train", "step": 950, "l1": 0.07204, "elapsed_s": 95.1}
+{"event": "train", "step": 1000, "l1": 0.07329, "elapsed_s": 99.7}
+{"event": "train", "step": 1050, "l1": 0.07451, "elapsed_s": 104.2}
+{"event": "train", "step": 1100, "l1": 0.07568, "elapsed_s": 108.8}
+{"event": "train", "step": 1150, "l1": 0.07678, "elapsed_s": 113.4}
+{"event": "train", "step": 1200, "l1": 0.07792, "elapsed_s": 118.1}
+{"event": "eval", "psnr": 50.651, "eval_images": 200, "elapsed_s": 118.6}
+{"event": "done", "step": 1200, "elapsed_s": 118.6}

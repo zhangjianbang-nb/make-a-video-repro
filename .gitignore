@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/**/ckpt_[0-9]*.pt
+
+# intermediate / superseded runs (logs and metrics are kept in the final dirs)
+results/video_v1_old/
+results/eval_smoke/
+results/eval_run1/
+results/eval_shared_final/
+results/eval_motion500/
+results/eval_motion1000/
+results/eval_warped_smoke/
+results/video_shared_smoke/
+results/video_motion_smoke/
+results/diag/
+
+# negative-experiment weights are large; their logs/metrics stay
+results/video_shared/*.pt
+results/video_motion/*.pt
+
+# model checkpoints (regenerable; see README for training commands)
+*.pt

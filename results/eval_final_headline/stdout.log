@@ -1,0 +1,20 @@
+/Users/whu/workspace/ai_workspace/make-a-video-repro-20261207/mav/model.py:50: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=layers)
+{"event": "sample", "model": "baseline_per_frame", "caption": "a red circle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00125, "speed": 0.036, "elapsed_s": 1.4}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a red square", "seed": 1000, "text_acc": 1.0, "jerk": 0.00085, "speed": 0.0362, "elapsed_s": 2.5}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a red triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00079, "speed": 0.0461, "elapsed_s": 3.6}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a green circle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00192, "speed": 0.034, "elapsed_s": 4.6}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a green square", "seed": 1000, "text_acc": 1.0, "jerk": 0.00072, "speed": 0.0273, "elapsed_s": 5.7}
+{"event": "sample", "model": "baseline_per_frame", "caption": "a green triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00112, "speed": 0.0458, "elapsed_s": 6.8}
+{"event": "aggregate", "model": "baseline_per_frame", "speed": {"mean": 0.03758, "std": 0.00662}, "jerk": {"mean": 0.00111, "std": 0.00041}, "flicker": {"mean": 4.23219, "std": 1.43882}, "area_cv": {"mean": 0.0377, "std": 0.02093}, "text_acc_frame": {"mean": 1.0, "std": 0.0}, "missing_frames": {"mean": 0.0, "std": 0.0}, "elapsed_s": 6.8}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a red circle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00057, "speed": 0.0333, "elapsed_s": 10.4}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a red square", "seed": 1000, "text_acc": 1.0, "jerk": 0.00078, "speed": 0.0329, "elapsed_s": 14.1}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a red triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00112, "speed": 0.0445, "elapsed_s": 17.7}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a green circle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00094, "speed": 0.0303, "elapsed_s": 21.3}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a green square", "seed": 1000, "text_acc": 1.0, "jerk": 0.00208, "speed": 0.0302, "elapsed_s": 25.0}
+{"event": "sample", "model": "make_a_video_temporal", "caption": "a green triangle", "seed": 1000, "text_acc": 1.0, "jerk": 0.00069, "speed": 0.0431, "elapsed_s": 28.6}
+{"event": "aggregate", "model": "make_a_video_temporal", "speed": {"mean": 0.03573, "std": 0.00587}, "jerk": {"mean": 0.00103, "std": 0.0005}, "flicker": {"mean": 3.98217, "std": 1.08726}, "area_cv": {"mean": 0.03862, "std": 0.02257}, "text_acc_frame": {"mean": 1.0, "std": 0.0}, "missing_frames": {"mean": 0.0, "std": 0.0}, "elapsed_s": 28.6}
+| model | text acc (frame) | text acc (video) | speed | jerk | flicker | area CV |
+|---|---|---|---|---|---|---|
+| baseline_per_frame | 1.000 | 1.000 | 0.0376 | 0.00111 | 4.23 | 0.038 |
+| make_a_video_temporal | 1.000 | 1.000 | 0.0357 | 0.00103 | 3.98 | 0.039 |
